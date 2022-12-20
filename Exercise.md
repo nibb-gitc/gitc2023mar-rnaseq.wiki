@@ -18,8 +18,8 @@
 
 ### 多変量解析 6
 * [[ex601]] -- 階層クラスタリング [Sato]
-* [[ex602]] -- MDSによる可視化　 [Sato]
-* [[ex603]] -- k-means法による次元圧縮　 [Sato]
+* [[ex602]] -- MDSによる可視化　[Sato]
+* [[ex603]] -- k-means法による次元圧縮　[Sato]
 * [[ex604]] -- t-SNE, UMAP [Sato]
 
 ### RNA-seq解析パイプライン _de_ _novo_ 7
