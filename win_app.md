@@ -94,7 +94,7 @@ git clone https://github.com/TransDecoder/TransDecoder
 tar zxvf sratoolkit.3.0.0-ubuntu64.tar.gz
 ```
 
-### 聴講生の方へ： 以降のソフトのインストールはオプションとします
+### 以降のソフトのインストールはオプションとします。PCの容量等を確認して適宜インストールをお願いします。
 
 11. [BUSCO](https://busco.ezlab.org/) をインストール　**4GBの空き容量が必要です**
 
