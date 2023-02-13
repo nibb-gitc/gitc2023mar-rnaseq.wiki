@@ -54,8 +54,8 @@ man
 * [問題資料](https://github.com/nibb-gitc/gitc2023mar-rnaseq/blob/main/images/homework_ngsE.pdf)
 
 * 参考資料
-    + [NGS基本データフォーマット（2022 冬 NGS解析入門コーステキスト）]()
-    + [クオリティコントロールとNGS基本ツール（2022 冬 NGS解析入門コーステキスト）]()
+    + [NGS基本データフォーマット（2022 冬 NGS解析入門コーステキスト）](https://github.com/nibb-unix/gitc202302-unix/blob/main/textbook/4_format.pdf)
+    + [クオリティコントロールとNGS基本ツール（2022 冬 NGS解析入門コーステキスト）](https://github.com/nibb-unix/gitc202302-unix/blob/main/textbook/5_ngs.pdf)
 
 ## IGV に関する宿題
 
