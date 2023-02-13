@@ -51,7 +51,7 @@ man
 ## NGS基本フォーマット・基本ツールに関する宿題
 
 以下の問題資料中で空欄となっているデータフォーマット名を埋めて完成させて下さい。
-* [問題資料](https://github.com/nibb-gitc/gitc2023mar-rnaseq/images/homework_ngsE.pdf)
+* [問題資料](https://github.com/nibb-gitc/gitc2023mar-rnaseq/blob/main/images/homework_ngsE.pdf)
 
 * 参考資料
     + [NGS基本データフォーマット（2022 冬 NGS解析入門コーステキスト）]()
