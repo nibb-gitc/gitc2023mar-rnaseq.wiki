@@ -6,13 +6,13 @@
 
 [公式HP@NIBB](https://www.nibb.ac.jp/gitc/2022-3rd/)
 
-## 聴講のための環境構築について
+## 聴講参加のための環境構築について
 
 * [[聴講環境の構築|support]] 
 
 ## 宿題
 
-受講生の方は以下の宿題を終わらせてトレーニングコースにのぞんで下さい。
+参加者の皆さんは以下の宿題を終わらせてトレーニングコースにのぞんで下さい。
 
 * [[宿題|homework]] 
 
@@ -43,7 +43,7 @@ The copyright of the lecture materials belongs to the National Institute for Bas
 
 ### サンプルデータ
 
-* [[sample_data|]]
+* [[sample_data|https://www.nibb.ac.jp/cproom/gitc/gitc202302.html]]
 
 ## 参考
 
@@ -53,8 +53,9 @@ The copyright of the lecture materials belongs to the National Institute for Bas
 
 UNIX 環境の構築に関する資料
 
-  * [Mac UNIX環境構築ガイド]()
-  * [Windows UNIX環境構築ガイド]()
+  * [Mac UNIX環境構築ガイド](https://github.com/nibb-gitc/gitc2023mar-rnaseq/blob/main/documents/terminal.pdf)
+  * [Windows10 UNIX環境構築ガイド](https://github.com/nibb-gitc/gitc2023mar-rnaseq/blob/main/documents/WSL_win10.pdf)
+  * [Windows11 UNIX環境構築ガイド](https://github.com/nibb-gitc/gitc2023mar-rnaseq/blob/main/documents/WSL_win11.pdf)
 
 ### Web links
 
