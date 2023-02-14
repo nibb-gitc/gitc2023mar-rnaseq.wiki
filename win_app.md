@@ -1,10 +1,6 @@
 ### windows WSLでの環境構築
 
-* RNA-seq入門で使用する各ソフトウェアを、Windows10 で使用するための設定方法です。<br>
-* なお、事前に Windows Subsystem for Linux （WSL）がインストールされていることが前提です。WSL/WSL2 のいずれでも構いません。
-
-    * 参考）https://docs.microsoft.com/ja-jp/windows/wsl/install-win10
-
+* RNA-seq入門で使用する各ソフトウェアを、Windows10,11 で使用するための設定方法です。
 * 使用したディストリビューションは Ubuntu 20.04.2 LTS です。
 * ダウンロードするだけのソフトウェアなどについては、ここの例ではパスを通していません。
     * 必要に応じてパスが通っている場所にコピーするか、```~/bin``` ディレクトリを作ってコピーした上に ```~/.bash_profile``` を編集してバスを通す などの操作をしてください。
