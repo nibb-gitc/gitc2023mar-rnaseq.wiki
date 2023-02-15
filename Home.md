@@ -45,6 +45,22 @@ The copyright of the lecture materials belongs to the National Institute for Bas
 
 * [[sample_data|https://www.nibb.ac.jp/cproom/gitc/gitc202302.html]]
 
+## よくある質問
+* [[FAQ|FAQ]]
+
+## Errata
+* [[Errata|Errata]]
+
+テキストの修正個所が見つかればここに記します。練習問題はwikiを直接修正します。
+
+## その他
+[[Tips]]
+
+## アンケート
+トレーニングコース終了後、アンケートにご協力ください
+* [受講生]()
+* [聴講生]()
+
 ## 参考
 
 ### NGS解析入門
@@ -103,20 +119,3 @@ NGS Informatics (Obsolete)
 バイオサイエンスの統計学―正しく活用するための実践理論(南江堂) 市原清志 [ISBN: 978-4-524-22036-6]
 
 Rの基礎とプログラミング技法(丸善出版)  U.リゲス著　石田基広訳  [ISBN: 978-4-621-06131-2]
-
-## FAQ
-[[FAQ]]
-
-### Errata
-
-* [[Errata]]
-
-テキストの修正個所が見つかればここに記します。練習問題はwikiを直接修正します。
-
-## その他
-[[Tips]]
-
-## アンケート
-トレーニングコース終了後、アンケートにご協力ください
-* [受講生]()
-* [聴講生]()
