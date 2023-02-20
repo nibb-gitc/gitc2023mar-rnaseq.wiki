@@ -17,7 +17,7 @@
 * [[ex501]] -- Genome-based RNA-seq pipeline (mapping and counting) [Yamaguchi] [要確認]
 
 ### 多変量解析 6
-* [[ex601]] -- 階層クラスタリング [Sato] [済]
+* [[ex601]] -- 階層クラスタリング、PCA [Sato] [済]
 * [[ex602]] -- MDSによる可視化　[Sato] [要確認]
 * [[ex603]] -- k-means法による次元圧縮　[Sato] [要確認]
 * [[ex604]] -- t-SNE, UMAP [Sato] [要確認]
