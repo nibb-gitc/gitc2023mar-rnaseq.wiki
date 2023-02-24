@@ -1,4 +1,4 @@
-### windows WSLでの環境構築
+## Windows WSLでの環境構築
 
 * RNA-seq入門で使用する各ソフトウェアを、Windows10,11 で使用するための設定方法です。
 * 使用したディストリビューションは Ubuntu 20.04.2 LTS です。
