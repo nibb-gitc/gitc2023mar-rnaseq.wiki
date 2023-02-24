@@ -38,7 +38,13 @@ sudo apt install stringtie
 sudo apt install hisat2
 ```
 
-3. [stringtie](https://github.com/gpertea/stringtie) から、```prepDE.py``` および ```prepDE.py3``` をダウンロードしておく
+3. [stringtie](https://github.com/gpertea/stringtie) のページに行き、 ```prepDE.py``` をクリック、「Raw」ボタンを押してからブラウザの「ページを別名で保存」してダウンロードする。 ```prepDE.py3``` も同様にダウンロードしておく。
+または、
+```
+curl http://ccb.jhu.edu/software/stringtie/dl/prepDE.py -O
+curl http://ccb.jhu.edu/software/stringtie/dl/prepDE.py3 -O
+```
+で保存
 
 4. [gffread](https://github.com/gpertea/gffread) を ```git``` および ```make``` コマンドでインストール
 * 同じ gffread ディレクトリ内にインストールされます
@@ -89,29 +95,6 @@ git clone https://github.com/TransDecoder/TransDecoder
 ```
 tar zxvf sratoolkit.3.0.0-ubuntu64.tar.gz
 ```
-
-11. Rで必要なパッケージはこちらです。
-  * https://www.r-project.org/
-    * 以下、追加で必要なパッケージ（依存パッケージを含む）（[インストールで困ったら](R_Package_Install)）
-    * CRAN パッケージ：
-      * coop
-      * dendextend
-      * gplots
-      * ggnewscale
-      * ggridges
-      * ggupset
-      * rgl  (インストールできない時は先に Xquartz https://www.xquartz.org/ をインストールする(Mac))
-      * Rtsne
-      * umap<br>
-    * Bioconductor パッケージ (https://bioconductor.org/install/ を参照)：
-      * edgeR
-      * topGO
-      * Rgraphviz
-      * org.Mm.eg.db
-      * org.Sc.sgd.db
-      * AnnotationHub
-      * clusterProfiler
-
 
 ### 以降のソフトのインストールはオプションとします。PCの容量等を確認して適宜インストールをお願いします。
 
