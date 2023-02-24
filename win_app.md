@@ -39,12 +39,7 @@ sudo apt install hisat2
 ```
 
 3. [stringtie](https://github.com/gpertea/stringtie) のページに行き、 ```prepDE.py``` をクリック、「Raw」ボタンを押してからブラウザの「ページを別名で保存」してダウンロードする。 ```prepDE.py3``` も同様にダウンロードしておく。
-または、
-```
-curl http://ccb.jhu.edu/software/stringtie/dl/prepDE.py -O
-curl http://ccb.jhu.edu/software/stringtie/dl/prepDE.py3 -O
-```
-で保存
+
 
 4. [gffread](https://github.com/gpertea/gffread) を ```git``` および ```make``` コマンドでインストール
 * 同じ gffread ディレクトリ内にインストールされます
