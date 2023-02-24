@@ -39,7 +39,7 @@ brew install wget
 brewでhisat2をインストールしても正常に動作しな場合は、下記のFAQのページを参考に対応ください。 <br>
 FAQ: https://github.com/nibb-gitc/gitc2023mar-rnaseq/wiki/FAQ
 
-5. [stringtie](https://github.com/gpertea/stringtie) のページに行き、 ```prepDE.py``` をクリック、「Raw」ボタンを押してからブラウザの「ページを別名で保存」するとしてダウンロードする。 ```prepDE.py3``` も同様にダウンロードしておく。
+5. [stringtie](https://github.com/gpertea/stringtie) のページに行き、 ```prepDE.py``` をクリック、「Raw」ボタンを押してからブラウザの「ページを別名で保存」してダウンロードする。 ```prepDE.py3``` も同様にダウンロードしておく。
 または、
 ```
 curl http://ccb.jhu.edu/software/stringtie/dl/prepDE.py -O
