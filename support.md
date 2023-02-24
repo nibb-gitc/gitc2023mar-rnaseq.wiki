@@ -9,6 +9,6 @@
 * [Windows10 UNIX環境構築ガイド](https://github.com/nibb-gitc/gitc2023mar-rnaseq/blob/main/documents/WSL_win10.pdf)
 * [Windows11 UNIX環境構築ガイド](https://github.com/nibb-gitc/gitc2023mar-rnaseq/blob/main/documents/WSL_win11.pdf)
 
-## 解析用ソフトウェアを自身のPCにインストールする方法
+## コマンドで使用する解析用ソフトウェアを自身のPCにインストールする方法
 * [[Mac|Mac_app]]
 * [[Windows|win_app]]
