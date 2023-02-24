@@ -90,6 +90,29 @@ git clone https://github.com/TransDecoder/TransDecoder
 tar zxvf sratoolkit.3.0.0-ubuntu64.tar.gz
 ```
 
+11. Rで必要なパッケージはこちらです。
+  * https://www.r-project.org/
+    * 以下、追加で必要なパッケージ（依存パッケージを含む）（[インストールで困ったら](R_Package_Install)）
+    * CRAN パッケージ：
+      * coop
+      * dendextend
+      * gplots
+      * ggnewscale
+      * ggridges
+      * ggupset
+      * rgl  (インストールできない時は先に Xquartz https://www.xquartz.org/ をインストールする(Mac))
+      * Rtsne
+      * umap<br>
+    * Bioconductor パッケージ (https://bioconductor.org/install/ を参照)：
+      * edgeR
+      * topGO
+      * Rgraphviz
+      * org.Mm.eg.db
+      * org.Sc.sgd.db
+      * AnnotationHub
+      * clusterProfiler
+
+
 ### 以降のソフトのインストールはオプションとします。PCの容量等を確認して適宜インストールをお願いします。
 
 11. [BUSCO](https://busco.ezlab.org/) をインストール　**4GBの空き容量が必要です**
