@@ -10,5 +10,6 @@
 * [Windows11 UNIX環境構築ガイド](https://github.com/nibb-gitc/gitc2023mar-rnaseq/blob/main/documents/WSL_win11.pdf)
 
 ## コマンドで使用する解析用ソフトウェアを自身のPCにインストールする方法
-* [[Mac|Mac_app]]
-* [[Windows|win_app]]
+* [[聴講参加のための環境構築|setup]] 内にあるリンクと同じものです
+  * [[Mac|Mac_app]]
+  * [[Windows|win_app]]
