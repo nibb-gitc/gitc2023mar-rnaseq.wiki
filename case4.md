@@ -213,6 +213,11 @@ BLASTは汎用性が高くそして奥の深い配列解析ツールである。
 
 ## Revision History
 
+### 2023-2-25
+
+* 動作確認 on bias5
+* NCBI BLAST: 2.13.0; diamond 2.0.15
+
 ### 2022-8-28
 * 動作確認。軽微な修正。(NCBI BLAST: 2.13.0; diamond: 2.0.12)
 
