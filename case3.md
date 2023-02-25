@@ -426,6 +426,11 @@ heatmap.2(as.matrix(logcpm.top200), col=heatmapColors, scale="row", trace="none"
 
 ## Revision History
 
+### 2023-2-25
+
+* 動作確認 on bias5
+* sratoolkit: ver. 3.0.0; salmon: ver 1.8.0; edgeR: 3.32.1)
+
 ### 2022-8-28
 
 * 動作確認
