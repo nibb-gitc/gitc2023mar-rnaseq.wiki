@@ -42,8 +42,6 @@ The copyright of the lecture materials belongs to the National Institute for Bas
 * 使用する講義資料、サンプルデータおよび講義動画は個人的な使用範囲内でお使いいただけますが、営利目的での使用、複製、加工、転載、販売、再配布は一切禁止致します。<br>Lecture materials, sample data and lecture videos to be used can be used within the scope of personal use, but use, duplication, processing, reprinting, sale, and redistribution for commercial purposes are strictly prohibited.
 * ダウンロードした講義資料、サンプルデータおよび講義動画に関連して参加者に直接的または間接的に発生する一切の損害（ハードウェア、ソフトウェアの破損、不具合等を含む。また、通常損害、特別損害、結果損害を問わない）および第三者からなされる請求について、基礎生物学研究所はその責任を一切負いません。<br>Any direct or indirect damages (including hardware, software damage, defects, etc.) related to downloaded lecture materials, sample data and lecture videos. (regardless of damages) and claims made by third parties, NIBB does not take any responsibility.
 
-講義資料の著作権は基礎生物学研究所に帰属します。無断転載や営利使用を禁止します。
-
 ### 練習問題・実戦演習
 
 * [[Exercise]]
