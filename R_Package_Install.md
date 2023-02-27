@@ -32,6 +32,7 @@
 ```
 > if (!require(“BiocManager”, quietly = TRUE))
     install.packages(“BiocManager”)
+> BiocManager::install("GenomeInfoDbData")
 > BiocManager::install("org.Sc.sgd.db")
 > BiocManager::install("org.Mm.eg.db")
 ```
