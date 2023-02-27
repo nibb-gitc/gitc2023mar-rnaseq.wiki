@@ -38,11 +38,12 @@
         * edgeR
         * topGO
         * Rgraphviz
+        * AnnotationHub
+        * clusterProfiler<br>
+      * BioManager パッケージ （[インストールで困ったら](R_Package_Install) を参照）：
         * GenomeInfoDbData
         * org.Mm.eg.db
         * org.Sc.sgd.db
-        * AnnotationHub
-        * clusterProfiler<br>
 
 
   * 表計算ソフトウェア（必須ではありません）
