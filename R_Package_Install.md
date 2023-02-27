@@ -17,7 +17,7 @@
    URL 'https://cran.ism.ac.jp/bin/macosx/contrib/4.2/PACKAGES' を開けません 
 ```
 
-リポジトリ cran.ism.ac.jp が死んでいる。リポジトリを変更する
+リポジトリ cran.ism.ac.jp が死んでいる。Rのターミナルでリポジトリを変更する
 
 ```
 > chooseCRANmirror()
@@ -27,7 +27,9 @@
 
 
 
-#### Bioconductor パッケージインストーラから見えない場合（org.Sc.sgd.db, org.Mm.eg.db 等）
+### Bioconductor パッケージインストーラから見えない場合（org.Sc.sgd.db, org.Mm.eg.db 等）
+
+Rのターミナルからインストールする
 
 ```
 > if (!require(“BiocManager”, quietly = TRUE))
