@@ -36,8 +36,13 @@
 * 7. [[多変量解析 (Multivariate analysis)|https://github.com/nibb-gitc/gitc2023mar-rnaseq/blob/main/textbook/7_NIBB_training_course_2023Mar_MS_p-h_v1.pdf]]
 * 8. [[Gene Ontology 解析|https://github.com/nibb-gitc/gitc2023mar-rnaseq/blob/main/textbook/8_GOanalysis.pdf]]
 
-講義資料の著作権は基礎生物学研究所に帰属します。無断転載や営利使用を禁止します。引用等のお問い合わせは重信教授まで (shige@nibb.ac.jp)<br> 
+#### 講義資料、サンプルデータおよびZoomでの講義動画についての注意事項
+* 使用する講義資料、サンプルデータおよび講義動画の著作権は基礎生物学研究所に帰属します。<br>引用等のお問い合わせは重信教授まで (shige@nibb.ac.jp)<br> 
 The copyright of the lecture materials belongs to the National Institute for Basic Biology, Japan.<br>Unauthorized reproduction or commercial use is prohibited.<br>For inquiries such as quotations, please contact Professor Shigenobu (shige@nibb.ac.jp).
+* 使用する講義資料、サンプルデータおよび講義動画は個人的な使用範囲内でお使いいただけますが、営利目的での使用、複製、加工、転載、販売、再配布は一切禁止致します。
+* ダウンロードした講義資料、サンプルデータおよび講義動画に関連して参加者に直接的または間接的に発生する一切の損害（ハードウェア、ソフトウェアの破損、不具合等を含む。また、通常損害、特別損害、結果損害を問わない）および第三者からなされる請求について、基礎生物学研究所はその責任を一切負いません。
+
+講義資料の著作権は基礎生物学研究所に帰属します。無断転載や営利使用を禁止します。
 
 ### 練習問題・実戦演習
 
