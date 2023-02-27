@@ -38,6 +38,7 @@
         * edgeR
         * topGO
         * Rgraphviz
+        * GenomeInfoDbData
         * org.Mm.eg.db
         * org.Sc.sgd.db
         * AnnotationHub
