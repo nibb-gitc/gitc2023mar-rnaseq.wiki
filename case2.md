@@ -185,7 +185,7 @@ y ←で確認
 元のgene.gtfファイルに新規に見出されたgtfがmergeされたgtfファイルが出力される。
 
 ```
-stringtie --merge -p 4 -G genes.gtf -o stringtie_merged_no_e.gtf sample.list
+stringtie --merge -p 4 -G ../genes.gtf -o stringtie_merged_no_e.gtf sample.list
 
 ```
 ## Inspect new anntation
