@@ -245,11 +245,8 @@ $ stringtie -p 4 -e -G stringtie_merged.gtf -o stringtie_count_e/2D2L_rep3/2D2L_
 prepDE.pyあるいはprepDE.py3 を使う。(stringtie開発者がedgeR / DEseq2用に提供)
 
 ```
-$ python2 prepDE.py -i stringtie_count_e
-あるいは
 $ prepDE.py3 -i stringtie_count_e
 ```
-今回のシステムはどちらにも対応させているが、python2を利用の場合は前者、python3の場合は後者となる。
 
 Results => transcript_count_matrix.csv, gene_count_matrix.csv
 
