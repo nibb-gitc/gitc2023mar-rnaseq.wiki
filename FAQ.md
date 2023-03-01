@@ -108,9 +108,16 @@ sshのオプションでX11フォワーディングをする場合、オプシ�
 Stackoverflowからの引用
 
 ```
-If you use ssh -X remotemachine the remote machine is treated as an untrusted client. So your local client sends a command to the remote machine and receives the graphical output. If your command violates some security settings you'll receive an error instead.
+If you use ssh -X remotemachine the remote machine is treated as an 
+untrusted client. So your local client sends a command to the remote 
+machine and receives the graphical output. If your command violates 
+some security settings you'll receive an error instead.
 
-But if you use ssh -Y remotemachine the remote machine is treated as a trusted client. This last option can open security problems. Because other graphical (X11) clients could sniff data from the remote machine (make screenshots, do keylogging and other nasty stuff) and it is even possible to alter those data.
+But if you use ssh -Y remotemachine the remote machine is treated 
+as a trusted client. This last option can open security problems. 
+Because other graphical (X11) clients could sniff data from the 
+remote machine (make screenshots, do keylogging and other nasty stuff) 
+and it is even possible to alter those data.
 ```
 
 
