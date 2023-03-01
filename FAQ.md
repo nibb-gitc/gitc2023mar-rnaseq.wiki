@@ -1,3 +1,12 @@
+### samtools flags した時に一番前に出る数字
+```
+samtools flags 83
+0x53	83	PAIRED,PROPER_PAIR,REVERSE,READ1
+```
+「0x53」　は、頭の「0x」が「この先は16進数」という意味であり、83を16進数で表すと53になる
+
+---
+
 ### R
 
 作業ディレクトリの設定
