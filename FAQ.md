@@ -93,3 +93,25 @@ Usage:
   <SRA accession number>        Comma-separated list of SRA accession numbers, e.g. --sra-acc SRR353653,SRR353654.
 ...（以下略）
 ```
+
+---
+
+### ssh -X と -Y の違い
+
+sshのオプションでX11フォワーディングをする場合、オプションとして -X と -Y のいずれかを選択する必要がある。この違いはリモート先を信頼するサーバとして扱うか、という違いがある。
+
+ -X の場合は接続先を信頼しないサーバとしては取り扱い、グラフィカルなデータを送信するのみになる。
+ -Y の場合は接続先を信頼するサーバとして取り扱い、グラフィカルなデータのみならずssh接続によるデータの改変などが可能になる。
+
+セキュリティ的には -X を使うべきである。ただし -X ではデータ改変ができないことから、X11 forwarding でエラーが出る可能性があるため、そのような場合は（相手先は信頼できるサーバであることを前提として） -Y を使用することを検討してもよいだろう。
+
+Stackoverflowからの引用
+
+```
+If you use ssh -X remotemachine the remote machine is treated as an untrusted client. So your local client sends a command to the remote machine and receives the graphical output. If your command violates some security settings you'll receive an error instead.
+
+But if you use ssh -Y remotemachine the remote machine is treated as a trusted client. This last option can open security problems. Because other graphical (X11) clients could sniff data from the remote machine (make screenshots, do keylogging and other nasty stuff) and it is even possible to alter those data.
+```
+
+
+
