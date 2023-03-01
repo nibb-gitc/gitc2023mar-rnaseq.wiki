@@ -105,7 +105,7 @@ sshのオプションでX11フォワーディングをする場合、オプシ�
 
 セキュリティ的には -X を使うべきである。ただし -X ではデータ改変ができないことから、X11 forwarding でエラーが出る可能性があるため、そのような場合は（相手先は信頼できるサーバであることを前提として） -Y を使用することを検討してもよいだろう。
 
-Stackoverflowからの引用
+StackExchangeからの引用
 
 ```
 If you use ssh -X remotemachine the remote machine is treated as an 
