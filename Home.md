@@ -34,6 +34,7 @@
 * 5. [[RNA-seq：ゲノムベース (RNA-seq analysis pipeline: Genome-based)|https://github.com/nibb-gitc/gitc2023mar-rnaseq/blob/main/textbook/5_RNA-Seq%20genome%20base.pdf]]
 * 6. [RNA-seq：_de novo_ & single cell (RNA-seq analysis pipeline: _de novo_)](https://github.com/nibb-gitc/gitc2023mar-rnaseq/blob/main/textbook/6_GITC2208-RNAseqDeNovo_SS_230220a.pdf)
 * 7. [[多変量解析 (Multivariate analysis)|https://github.com/nibb-gitc/gitc2023mar-rnaseq/blob/main/textbook/7_NIBB_training_course_2023Mar_MS_p-h_v1.pdf]]
+   * 補足資料 [[線形モデル・計画行列 (Linear model / Design matrix)|https://github.com/nibb-gitc/gitc2020jun-rnaseq/blob/master/textbook/NIBB_training_course_2020Jul_MS1_v0_design-contrast_matrix.key.pdf]]
 * 8. [[Gene Ontology 解析|https://github.com/nibb-gitc/gitc2023mar-rnaseq/blob/main/textbook/8_GOanalysis.pdf]]
 
 #### 講義資料補足
