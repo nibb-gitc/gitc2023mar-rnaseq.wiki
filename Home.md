@@ -63,7 +63,7 @@ The copyright of the lecture materials belongs to the National Institute for Bas
 
 ## アンケート
 トレーニングコース終了後、アンケートにご協力ください
-* [受講生]()
+* [受講生](https://forms.gle/B5AK92LDrN3b5ZCT8)
 * [聴講生]()
 
 ## 参考
