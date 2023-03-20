@@ -4,7 +4,7 @@
 
 これらのdataを用いて、HISAT2 -> StringTie -> edgeR のパイプラインで新規トランスクリプトの発見も含めて、DEG (differential expressed genes)を明らかにせよ。
 
-マッピング結果をIGVで可視化し、DEGのを確認せよ。
+マッピング結果をIGVで可視化し、DEGを確認せよ。
 
 ## Data
 
