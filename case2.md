@@ -267,7 +267,7 @@ MSTRG.6|MIR838A              0          0          1        0        0        0
 MSTRG.7|AtPPa1              67         70         54       45       33       25
 
 group <- c(rep("2D2L", 3), rep("2D", 3))
-D <- DGEList(dat, group=group)
+D <- DEGList(dat, group=group)
 D <- calcNormFactors(D)
 D <- estimateCommonDisp(D)
 D <- estimateTagwiseDisp(D)
